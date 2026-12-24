@@ -1,0 +1,13 @@
+{
+  "name": "buho-client-portal",
+  "version": "1.0.0",
+  "description": "White-label client portal for agencies. Pure Node, zero dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=14" },
+  "keywords": ["client-portal", "white-label", "agency", "dashboard", "montevideo"],
+  "author": "Búho Labs — Muhammad Whiz",
+  "license": "MIT"
+}
